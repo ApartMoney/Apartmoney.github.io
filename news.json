@@ -1,9 +1,16 @@
 {
-	"lastBuildDate":"Sun, 29 Nov 2026 12:20:01 +0900",
-	"total":314911,
+	"lastBuildDate":"Sun, 29 Nov 2026 12:30:01 +0900",
+	"total":314912,
 	"start":1,
 	"display":30,
 	"items":[
+		{
+			"title":"오늘의인사-농림부, 연합뉴스TV, DB그룹 외",
+			"originallink":"https:\/\/www.khan.co.kr\/article\/202611291222001",
+			"link":"https:\/\/n.news.naver.com\/mnews\/article\/032\/0003485671?sid=102",
+			"description":"황혁순 △김포<b>청라<\/b>사업단 이찬희 △경인본부지원파트 최진영 △시흥시화사업단 최인식 △부산본부지원파트 정현철 △거제통영사업단 손병채 △서대구사업단 이영수 △안동사업단 권영옥 △순천사업단 김수진... ",
+			"pubDate":"Sun, 29 Nov 2026 12:22:00 +0900"
+		},
 		{
 			"title":"[주간 유통 나침반] 홈플러스, 67개점 휴업…에이피알·현대그린푸드 사...",
 			"originallink":"https:\/\/www.joongangenews.com\/news\/articleView.html?idxno=567331",
@@ -206,13 +213,6 @@
 			"link":"https:\/\/www.insight.co.kr\/news\/583919",
 			"description":"인권위는 27일 인천에 거주하는 외국인 주민을 <b>청라<\/b>하늘대교 통행료 감면 대상에서 제외한 것은 국적을 이유로 한 차별이라며, 전날(26일) 인천경제자유구역청장에게 제도 개선을 권고했다고 밝혔다.<b>청라<\/b>하늘대교는 지난... ",
 			"pubDate":"Fri, 27 Nov 2026 18:06:00 +0900"
-		},
-		{
-			"title":"[인사] DB손해보험",
-			"originallink":"http:\/\/www.paxetv.com\/news\/articleView.html?idxno=288128",
-			"link":"http:\/\/www.paxetv.com\/news\/articleView.html?idxno=288128",
-			"description":"김포<b>청라<\/b>사업단       이찬희          ▲ 경인본부지원파트   최진영 ▲ 시흥시화사업단       최인식          ▲ 부산본부지원파트   정현철 ▲ 거제통영사업단       손병채          ▲ 서대구사업단       이영수 ▲ 안동사업단... ",
-			"pubDate":"Fri, 27 Nov 2026 17:56:00 +0900"
 		}
 	]
 }
