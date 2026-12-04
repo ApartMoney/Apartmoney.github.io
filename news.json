@@ -1,9 +1,16 @@
 {
-	"lastBuildDate":"Fri, 04 Dec 2026 15:10:01 +0900",
-	"total":315718,
+	"lastBuildDate":"Fri, 04 Dec 2026 15:20:01 +0900",
+	"total":315720,
 	"start":1,
 	"display":30,
 	"items":[
+		{
+			"title":"인천시 &quot;5차 철도망 계획에 5개 건의 사업 모두 반영&quot;",
+			"originallink":"https:\/\/www.obsnews.co.kr\/news\/articleView.html?idxno=1546009",
+			"link":"https:\/\/www.obsnews.co.kr\/news\/articleView.html?idxno=1546009",
+			"description":"대장홍대선 <b>청라<\/b> 연장과 인천신항선 등 2개 사업은 추가 검토사업에 포함됐습니다. 시는 인천 전역을 연결하는 '1시간 생활권' 구현과 수도권 주요 거점을 잇는 광역교통망 확충 기반이 마련된 것으로 평가했습니다.",
+			"pubDate":"Fri, 04 Dec 2026 15:12:00 +0900"
+		},
 		{
 			"title":"[주간분양] 행정기관 2차 이전 앞둔 세종서 2191가구 청약…전국 9666가구",
 			"originallink":"https:\/\/www.dailian.co.kr\/news\/view\/1723480\/?sc=Naver",
@@ -103,13 +110,6 @@
 			"pubDate":"Fri, 04 Dec 2026 14:24:00 +0900"
 		},
 		{
-			"title":"구자욱 저격 왜? &quot;더블A 수준이 300억이라니 상식적인가, 떠날 때도 축복...",
-			"originallink":"https:\/\/www.starnewskorea.com\/sports\/2026\/12\/04\/2026120414105597299",
-			"link":"https:\/\/m.sports.naver.com\/kbaseball\/article\/108\/0003491960",
-			"description":"SSG는 이번 계약에 관해 &quot;KBO리그 역사상 최대 규모의 투자&quot;라면서 &quot;SSG는 2028년 <b>청라<\/b>돔 개장을 앞두고 지속적인 우승 경쟁력을 갖춘 강팀을 구축한다는 중장기 마스터플랜 아래 구자욱 영입을 추진했다. 리그를... ",
-			"pubDate":"Fri, 04 Dec 2026 14:22:00 +0900"
-		},
-		{
 			"title":"정부, 철도망 10년간 236조원 투자안 공개…GTX D·E·F 등 신규사업 75개",
 			"originallink":"https:\/\/www.industrynews.co.kr\/news\/articleView.html?idxno=90851",
 			"link":"https:\/\/www.industrynews.co.kr\/news\/articleView.html?idxno=90851",
@@ -117,17 +117,24 @@
 			"pubDate":"Fri, 04 Dec 2026 14:22:00 +0900"
 		},
 		{
-			"title":"철도망 확충에 10년간 236조 투입…GTX 2기에 약 22조",
-			"originallink":"http:\/\/mbn.mk.co.kr\/pages\/news\/newsView.php?category=mbn00009&news_seq_no=5234580",
-			"link":"https:\/\/n.news.naver.com\/mnews\/article\/057\/0001981194?sid=102",
-			"description":"국토부는 이번 계획에는 예산 문제로 포함되지 않은 신천신림선, 대장홍대선 <b>청라<\/b> 연장, 울산∼경주 광역철도 등 35개 사업에 대해 향후 추가 반영을 검토할 계획입니다. 5차 계획이 시행되면 국내 철도 영업거리는... ",
-			"pubDate":"Fri, 04 Dec 2026 14:18:00 +0900"
+			"title":"구자욱 저격 왜? &quot;더블A 수준이 300억이라니 상식적인가, 떠날 때도 축복...",
+			"originallink":"https:\/\/www.starnewskorea.com\/sports\/2026\/12\/04\/2026120414105597299",
+			"link":"https:\/\/m.sports.naver.com\/kbaseball\/article\/108\/0003491960",
+			"description":"SSG는 이번 계약에 관해 &quot;KBO리그 역사상 최대 규모의 투자&quot;라면서 &quot;SSG는 2028년 <b>청라<\/b>돔 개장을 앞두고 지속적인 우승 경쟁력을 갖춘 강팀을 구축한다는 중장기 마스터플랜 아래 구자욱 영입을 추진했다. 리그를... ",
+			"pubDate":"Fri, 04 Dec 2026 14:22:00 +0900"
 		},
 		{
 			"title":"박진만은 끝까지 몰랐다…'SSG 이적' 공식발표 직전 구자욱이 전화해 꺼...",
 			"originallink":"https:\/\/www.wikitree.co.kr\/articles\/1180392",
 			"link":"https:\/\/www.wikitree.co.kr\/articles\/1180392",
 			"description":"이와 관련해 SSG 랜더스 구단은 &quot;2028년 <b>청라<\/b>돔 개장을 앞두고 지속적인 우승 경쟁력을 갖춘 강팀을 구축한다는 중장기 마스터플랜 아래 구자욱 영입을 추진했다&quot;라며 &quot;리그를 대표하는 스타플레이어의 합류는 팬들에게... ",
+			"pubDate":"Fri, 04 Dec 2026 14:18:00 +0900"
+		},
+		{
+			"title":"철도망 확충에 10년간 236조 투입…GTX 2기에 약 22조",
+			"originallink":"http:\/\/mbn.mk.co.kr\/pages\/news\/newsView.php?category=mbn00009&news_seq_no=5234580",
+			"link":"https:\/\/n.news.naver.com\/mnews\/article\/057\/0001981194?sid=102",
+			"description":"국토부는 이번 계획에는 예산 문제로 포함되지 않은 신천신림선, 대장홍대선 <b>청라<\/b> 연장, 울산∼경주 광역철도 등 35개 사업에 대해 향후 추가 반영을 검토할 계획입니다. 5차 계획이 시행되면 국내 철도 영업거리는... ",
 			"pubDate":"Fri, 04 Dec 2026 14:18:00 +0900"
 		},
 		{
@@ -206,13 +213,6 @@
 			"link":"https:\/\/www.ekn.kr\/web\/view.php?key=20261204028018878",
 			"description":"신천신림선과 대장홍대선 <b>청라<\/b> 연장, 경강선 연장, 신분당선 군포·안산·의왕 연장, 위례문산선, KTX 파주 연장, 서울 3호선 양주 연장 등 35개 사업은 추가 검토사업으로 분류됐다. 한국교통연구원은 이번 계획이... ",
 			"pubDate":"Fri, 04 Dec 2026 13:50:00 +0900"
-		},
-		{
-			"title":"인천시, 인천발 KTX 인천공항 연장 등 3개 사업 포함 5개 철도사업 모두...",
-			"originallink":"https:\/\/www.kdpress.co.kr\/news\/articleView.html?idxno=210211",
-			"link":"https:\/\/www.kdpress.co.kr\/news\/articleView.html?idxno=210211",
-			"description":"대장홍대선 <b>청라<\/b> 연장 사업과 인천신항선 등 2개 사업이 추가검토사업에 포함됐다고 밝혔다.... 대장홍대선 <b>청라<\/b> 연장 사업은 추가검토사업에 포함돼 사업 추진의 가능성을 이어가게 됐다. 민자사업 전환 검토를 통해... ",
-			"pubDate":"Fri, 04 Dec 2026 13:48:00 +0900"
 		}
 	]
 }
