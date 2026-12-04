@@ -1,9 +1,37 @@
 {
-	"lastBuildDate":"Fri, 04 Dec 2026 11:50:01 +0900",
-	"total":315660,
+	"lastBuildDate":"Fri, 04 Dec 2026 12:00:01 +0900",
+	"total":315664,
 	"start":1,
 	"display":30,
 	"items":[
+		{
+			"title":"유동수 의원, 계양구 숙원 철도사업 3건 제5차 국가철도망 구축계획안 ...",
+			"originallink":"https:\/\/www.kmaeil.com\/news\/articleView.html?idxno=661045",
+			"link":"https:\/\/www.kmaeil.com\/news\/articleView.html?idxno=661045",
+			"description":"인천 계양구의 오랜 숙원사업인 수도권광역급행철도(GTX)-D Y자 노선과 GTX-E 노선, 대장홍대선 <b>청라<\/b>연장사업이 모두 제5차 국가철도망 구축계획안에 반영됐다. GTX-D Y자 노선과 GTX-E 노선은 신규사업으로, 대장홍대선 <b>청라<\/b>연... ",
+			"pubDate":"Fri, 04 Dec 2026 11:54:00 +0900"
+		},
+		{
+			"title":"박찬대 인천시장, &quot;인천 철도사업 5건 국가계획 반영&quot;…1시간 생활권 속...",
+			"originallink":"https:\/\/www.discoverynews.kr\/news\/articleView.html?idxno=1108767",
+			"link":"https:\/\/www.discoverynews.kr\/news\/articleView.html?idxno=1108767",
+			"description":"대장홍대선 <b>청라<\/b> 연장과 인천신항선은 추가검토사업에 포함됐다. GTX-D·E 노선은 인천과 서울 및 수도권 주요... 추가검토사업에 오른 대장홍대선 <b>청라<\/b> 연장은 <b>청라<\/b>국제도시 등 인천 서북부 지역의 서울 접근성을 개선할... ",
+			"pubDate":"Fri, 04 Dec 2026 11:50:00 +0900"
+		},
+		{
+			"title":"103.6조 신규 철도사업 추진…5차 철도망 계획안 공개",
+			"originallink":"https:\/\/www.electimes.com\/news\/articleView.html?idxno=375695",
+			"link":"https:\/\/www.electimes.com\/news\/articleView.html?idxno=375695",
+			"description":"한편 이번 계획에 반영된 사업은 사전타당성조사와 예비타당성조사 등 후속 절차를 밟는다. 대장홍대선 <b>청라<\/b> 연장, 울산~경주 광역철도 등 35개 사업은 추가 검토 대상으로 남았다.",
+			"pubDate":"Fri, 04 Dec 2026 11:50:00 +0900"
+		},
+		{
+			"title":"경기남부 광역철도 5차 국가철도망 반영…103조6천억원 투입, GTX D·E·F도...",
+			"originallink":"https:\/\/www.cbci.co.kr\/news\/articleView.html?idxno=633362",
+			"link":"https:\/\/www.cbci.co.kr\/news\/articleView.html?idxno=633362",
+			"description":"한편 신천신림선과 대장홍대선 <b>청라<\/b> 연장, 울산~경주 광역철도 등 이번 계획에 포함되지 않은 35개 사업은 향후 추가 반영 여부를 검토할 예정이다. 경기남부 광역철도 5차 국가철도망 반영,103조6천억원 투입, GTX D... ",
+			"pubDate":"Fri, 04 Dec 2026 11:50:00 +0900"
+		},
 		{
 			"title":"5차 철도망, 메가프로젝트 연계·GTX 신설…&quot;90만명 고용 효과&quot;(종합2보...",
 			"originallink":"https:\/\/www.yna.co.kr\/view\/AKR20261203182502003?input=1195m",
@@ -173,13 +201,6 @@
 			"pubDate":"Fri, 04 Dec 2026 10:56:00 +0900"
 		},
 		{
-			"title":"제5차 국가철도망에 인천 건의 5개 사업 모두 담겼다, '1시간 생활권' 속...",
-			"originallink":"https:\/\/news.ifm.kr\/news\/articleView.html?idxno=486395",
-			"link":"https:\/\/news.ifm.kr\/news\/articleView.html?idxno=486395",
-			"description":"나머지 대장홍대선 <b>청라<\/b> 연장 사업과 인천신항선 등 2개 사업은 추가검토사업에 이름을 올렸다.... 대장홍대선 <b>청라<\/b> 연장 사업은 민자사업 전환 검토를 통해 사업 방식과 재원 조달 방안을 구체화할 계기를 마련했으며... ",
-			"pubDate":"Fri, 04 Dec 2026 10:50:00 +0900"
-		},
-		{
 			"title":"인천시가 건의한 5개 철도사업 국가계획 반영",
 			"originallink":"https:\/\/www.businesskorea.co.kr\/news\/articleView.html?idxno=282905",
 			"link":"https:\/\/www.businesskorea.co.kr\/news\/articleView.html?idxno=282905",
@@ -187,32 +208,11 @@
 			"pubDate":"Fri, 04 Dec 2026 10:50:00 +0900"
 		},
 		{
-			"title":"인천 5개 철도 노선 ‘제5차 철도망 계획’ 모두 반영",
-			"originallink":"https:\/\/www.kyeongin.com\/article\/1775986",
-			"link":"https:\/\/www.kyeongin.com\/article\/1775986",
-			"description":"GTX-D·E, 인천발 KTX 인천공항발 등 3개 반영 대장홍대선 <b>청라<\/b> 연장·인천신항선은 추가검토 대장홍대선... 대장홍대선 <b>청라<\/b> 연장선, 인천신항과 경기 시흥 월곶을 연결하는 인천신항선도 추가검토사업에 반영됐다.... ",
-			"pubDate":"Fri, 04 Dec 2026 10:44:00 +0900"
-		},
-		{
-			"title":"인천시 &quot;5차 국가철도망 구축계획에 5개 건의사업 모두 반영&quot;",
-			"originallink":"https:\/\/www.yna.co.kr\/view\/AKR20261204065500065?input=1195m",
-			"link":"https:\/\/n.news.naver.com\/mnews\/article\/001\/0016480578?sid=102",
-			"description":"이와 함께 대장홍대선 <b>청라<\/b> 연장 사업, 인천신항선 등 2개 사업이 추가검토사업에 포함됐다. 시는 그동안... 대장홍대선 <b>청라<\/b> 연장 사업은 추가검토사업에 포함돼 사업 추진의 가능성을 이어가게 됐다. 민자사업 전환... ",
-			"pubDate":"Fri, 04 Dec 2026 10:42:00 +0900"
-		},
-		{
-			"title":"돈이 문제가 아니었다...삼성팬들이 구자욱 SSG행에 배신감 폭발한 ‘진...",
-			"originallink":"https:\/\/www.wikitree.co.kr\/articles\/1180311",
-			"link":"https:\/\/www.wikitree.co.kr\/articles\/1180311",
-			"description":"SSG는 이 자리에서 선수의 고민을 듣고 2028년 <b>청라<\/b>돔 비전과 영입 의지를 공유했다고 밝혔다. 첫 만남에선 금액 제안이 없었다는 게 SSG 설명이다. 이후 협상은 30일 2차, 12월 1일 3·4차 미팅을 거쳐 2일 밤 구자욱의... ",
-			"pubDate":"Fri, 04 Dec 2026 10:40:00 +0900"
-		},
-		{
-			"title":"인천 5개 철도 사업, 국가철도망 계획안 반영",
-			"originallink":"http:\/\/news.lghellovision.net\/news\/articleView.html?idxno=564863",
-			"link":"http:\/\/news.lghellovision.net\/news\/articleView.html?idxno=564863",
-			"description":"대장홍대선 <b>청라<\/b> 연장 사업과 인천신항선은 추가검토사업에 포함됐는데요. 특히 대장홍대선의 경우 민자사업 전환 검토를 조건으로 추가검토사업에 담겼습니다. 박찬대 인천시장은 &quot;인천의 주요 거점을 촘촘하게... ",
-			"pubDate":"Fri, 04 Dec 2026 10:40:00 +0900"
+			"title":"제5차 국가철도망에 인천 건의 5개 사업 모두 담겼다, '1시간 생활권' 속...",
+			"originallink":"https:\/\/news.ifm.kr\/news\/articleView.html?idxno=486395",
+			"link":"https:\/\/news.ifm.kr\/news\/articleView.html?idxno=486395",
+			"description":"나머지 대장홍대선 <b>청라<\/b> 연장 사업과 인천신항선 등 2개 사업은 추가검토사업에 이름을 올렸다.... 대장홍대선 <b>청라<\/b> 연장 사업은 민자사업 전환 검토를 통해 사업 방식과 재원 조달 방안을 구체화할 계기를 마련했으며... ",
+			"pubDate":"Fri, 04 Dec 2026 10:50:00 +0900"
 		}
 	]
 }
