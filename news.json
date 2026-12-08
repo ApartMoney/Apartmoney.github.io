@@ -1,9 +1,16 @@
 {
-	"lastBuildDate":"Tue, 08 Dec 2026 17:00:01 +0900",
+	"lastBuildDate":"Tue, 08 Dec 2026 17:10:00 +0900",
 	"total":315974,
 	"start":1,
 	"display":30,
 	"items":[
+		{
+			"title":"[사설] 세종시 지지 '아산 돔구장' 전망 밝다",
+			"originallink":"https:\/\/www.joongdo.co.kr\/web\/view.php?key=20261208010002840",
+			"link":"https:\/\/www.joongdo.co.kr\/web\/view.php?key=20261208010002840",
+			"description":"서울 구로구에 고척 돔구장이 있고 인천 <b>청라<\/b> 돔구장과 서울 잠실 돔구장까지 진행 중인 수도권은 급하지 않다. 문화 균형발전의 새 거점으로 활용하려는 야무진 계획에 가산점이 부여돼야 할 주된 이유다. 쟁점이 되는... ",
+			"pubDate":"Tue, 08 Dec 2026 17:04:00 +0900"
+		},
 		{
 			"title":"[OBS 뉴스 오늘1] 인천 철도망 확충 청신호…국비 8조 원 시대 열었다",
 			"originallink":"https:\/\/www.obsnews.co.kr\/news\/articleView.html?idxno=1546359",
@@ -17,13 +24,6 @@
 			"link":"https:\/\/n.news.naver.com\/mnews\/article\/666\/0000135684?sid=102",
 			"description":"앞서 인천시는 지난 2025년 6월 대광위에 대장홍대선 <b>청라<\/b>연장선과 운연~신천 광역도로, 제2영흥대교 사업... 다만, 시가 요청한 신규사업 중 1개인 대장홍대선 <b>청라<\/b> 연장은 추가검토 사업에 담겼다. 대장홍대선 <b>청라<\/b> 연장... ",
 			"pubDate":"Tue, 08 Dec 2026 16:48:00 +0900"
-		},
-		{
-			"title":"수도권 광역교통, GTX 중심으로…철도 사업도 다수 추진",
-			"originallink":"https:\/\/www.kihoilbo.co.kr\/news\/articleView.html?idxno=3043515",
-			"link":"https:\/\/www.kihoilbo.co.kr\/news\/articleView.html?idxno=3043515",
-			"description":"▲신천신림선 ▲위례과천선 안양 연장 ▲대장홍대선 <b>청라<\/b> 연장 ▲경인구로선 평창동 연장 ▲숭의송우선 ▲신분당선 군포·안산·의왕 연장 ▲통일로선(지축~금촌) ▲신안산선 대부도 연장 ▲위례문산선 ▲위례과천선... ",
-			"pubDate":"Tue, 08 Dec 2026 16:44:00 +0900"
 		},
 		{
 			"title":"국가철도망 계획 반영 지자체들 희비… 재원 마련·후속 절차 고민도",
@@ -75,13 +75,6 @@
 			"pubDate":"Tue, 08 Dec 2026 15:27:00 +0900"
 		},
 		{
-			"title":"베르디움으로 성장한 호반건설, '써밋'으로 주택 브랜드 고급화 속도",
-			"originallink":"https:\/\/www.newsway.co.kr\/news\/view?ud=2026120815090574444",
-			"link":"https:\/\/www.newsway.co.kr\/news\/view?ud=2026120815090574444",
-			"description":"8일 건설업계에 따르면 호반그룹이 베르디움 브랜드를 내걸고 신규 분양에 나선 것으로 확인된 마지막 단지는 2021년 12월 인천 서구에서 공급한 '<b>청라<\/b> 호반베르디움 6차'다. 이후 호반그룹의 신규 분양 단지에는 써밋... ",
-			"pubDate":"Tue, 08 Dec 2026 15:14:00 +0900"
-		},
-		{
 			"title":"대장홍대선 <b>청라<\/b> 연장·인천신항선, 추가 검토사업 추진 '조건'이 관건",
 			"originallink":"https:\/\/www.incheontoday.com\/news\/articleView.html?idxno=327453",
 			"link":"https:\/\/www.incheontoday.com\/news\/articleView.html?idxno=327453",
@@ -89,17 +82,24 @@
 			"pubDate":"Tue, 08 Dec 2026 15:14:00 +0900"
 		},
 		{
-			"title":"국제성모병원, 협력병원 간담회 개최…동반성장 파트너상 수여",
-			"originallink":"https:\/\/www.medigatenews.com\/news\/3034560974",
-			"link":"https:\/\/www.medigatenews.com\/news\/3034560974",
-			"description":"수상 기관은 종합병원 검단탑병원·온누리병원, 병원 인천연세병원·<b>청라<\/b>여성병원, 요양병원 <b>청라<\/b>베스트요양병원·서울대효<b>청라<\/b>요양병원, 의원 라이프원의원이다. 고동현 의료원장은 “의료는 어느 한 기관만으로 완성될... ",
-			"pubDate":"Tue, 08 Dec 2026 15:08:00 +0900"
+			"title":"베르디움으로 성장한 호반건설, '써밋'으로 주택 브랜드 고급화 속도",
+			"originallink":"https:\/\/www.newsway.co.kr\/news\/view?ud=2026120815090574444",
+			"link":"https:\/\/www.newsway.co.kr\/news\/view?ud=2026120815090574444",
+			"description":"8일 건설업계에 따르면 호반그룹이 베르디움 브랜드를 내걸고 신규 분양에 나선 것으로 확인된 마지막 단지는 2021년 12월 인천 서구에서 공급한 '<b>청라<\/b> 호반베르디움 6차'다. 이후 호반그룹의 신규 분양 단지에는 써밋... ",
+			"pubDate":"Tue, 08 Dec 2026 15:14:00 +0900"
 		},
 		{
 			"title":"역세권도 거리가 경쟁력",
 			"originallink":"https:\/\/www.ilyosisa.co.kr\/news\/article.html?no=259382",
 			"link":"https:\/\/www.ilyosisa.co.kr\/news\/article.html?no=259382",
 			"description":"현재 공사 중인 <b>청라<\/b>연장선 개통 시 서울 주요 지역까지 생활권이 확대된다. 경인고속도로 부평IC와 수도권제1순환고속도로 중동IC에 가까워 차량을 이용한 수도권 각 지역 접근성도 우수하다. 단지 인근에 있는... ",
+			"pubDate":"Tue, 08 Dec 2026 15:08:00 +0900"
+		},
+		{
+			"title":"국제성모병원, 협력병원 간담회 개최…동반성장 파트너상 수여",
+			"originallink":"https:\/\/www.medigatenews.com\/news\/3034560974",
+			"link":"https:\/\/www.medigatenews.com\/news\/3034560974",
+			"description":"수상 기관은 종합병원 검단탑병원·온누리병원, 병원 인천연세병원·<b>청라<\/b>여성병원, 요양병원 <b>청라<\/b>베스트요양병원·서울대효<b>청라<\/b>요양병원, 의원 라이프원의원이다. 고동현 의료원장은 “의료는 어느 한 기관만으로 완성될... ",
 			"pubDate":"Tue, 08 Dec 2026 15:08:00 +0900"
 		},
 		{
@@ -201,17 +201,17 @@
 			"pubDate":"Tue, 08 Dec 2026 10:10:00 +0900"
 		},
 		{
-			"title":"계양 효성동, 봉오대로·경인고속 지하화…'서해그랑블 뉴어반' 공급",
-			"originallink":"https:\/\/www.cstimes.com\/news\/articleView.html?idxno=730993",
-			"link":"https:\/\/www.cstimes.com\/news\/articleView.html?idxno=730993",
-			"description":"서울 신월IC에서 인천 <b>청라<\/b>1동까지 약 15.3㎞ 구간을 지하화하는 사업으로 총사업비는 약 1조3780억원 규모다.... 서울2호선 계양·<b>청라<\/b> 연장 논의도 광역교통망 관련 관심 요소로 거론된다. 다만 아직 확정된 사업 단계와는... ",
-			"pubDate":"Tue, 08 Dec 2026 10:00:00 +0900"
-		},
-		{
 			"title":"서울2호선 신정지선 김포 연장 계획 반영··· 대장홍대선 <b>청라<\/b> 연장 밀...",
 			"originallink":"https:\/\/www.incheontoday.com\/news\/articleView.html?idxno=327427",
 			"link":"https:\/\/www.incheontoday.com\/news\/articleView.html?idxno=327427",
 			"description":"반면 비슷한 방향으로 추진된 대장홍대선 <b>청라<\/b> 연장 사업은 추가 검토사업에 그치면서 두 사업의 희비가... 대장홍대선 <b>청라<\/b> 연장 사업은 당초 서울2호선 <b>청라<\/b> 연장이라는 이름으로 추진됐다. 서울2호선 홍대입구역에서... ",
+			"pubDate":"Tue, 08 Dec 2026 10:00:00 +0900"
+		},
+		{
+			"title":"계양 효성동, 봉오대로·경인고속 지하화…'서해그랑블 뉴어반' 공급",
+			"originallink":"https:\/\/www.cstimes.com\/news\/articleView.html?idxno=730993",
+			"link":"https:\/\/www.cstimes.com\/news\/articleView.html?idxno=730993",
+			"description":"서울 신월IC에서 인천 <b>청라<\/b>1동까지 약 15.3㎞ 구간을 지하화하는 사업으로 총사업비는 약 1조3780억원 규모다.... 서울2호선 계양·<b>청라<\/b> 연장 논의도 광역교통망 관련 관심 요소로 거론된다. 다만 아직 확정된 사업 단계와는... ",
 			"pubDate":"Tue, 08 Dec 2026 10:00:00 +0900"
 		}
 	]
