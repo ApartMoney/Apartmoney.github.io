@@ -1,9 +1,16 @@
 {
-	"lastBuildDate":"Thu, 10 Dec 2026 18:50:00 +0900",
-	"total":316213,
+	"lastBuildDate":"Thu, 10 Dec 2026 19:00:01 +0900",
+	"total":316214,
 	"start":1,
 	"display":30,
 	"items":[
+		{
+			"title":"롯데 자이언츠 없어서 오히려 유리?…5만석 '초대형 야구 돔구장' 유치...",
+			"originallink":"https:\/\/www.xportsnews.com\/article\/2227885",
+			"link":"https:\/\/m.sports.naver.com\/kbaseball\/article\/311\/0002088836",
+			"description":"이번 복합 돔 선정은 KBO리그에 기존 서울 고척스카이돔, 2028시즌 개장 앞두고 있는 건설 중인 인천 <b>청라<\/b>돔(가칭), 2027년부터 건설에 돌입하는 서울 잠실돔(가칭)에 이어 네 번째 돔 야구장이 들어설지 여부와 맞물려... ",
+			"pubDate":"Thu, 10 Dec 2026 18:52:00 +0900"
+		},
 		{
 			"title":"'308억 사나이' 구자욱, '동료들의 축하 받으며 SSG 입단식' [엑's 현장]",
 			"originallink":"https:\/\/www.xportsnews.com\/article\/2227884",
@@ -173,17 +180,17 @@
 			"pubDate":"Thu, 10 Dec 2026 16:48:00 +0900"
 		},
 		{
-			"title":"[인천] 인천로봇랜드 산업용지 첫 분양...&quot;로봇기업 집적화&quot;",
-			"originallink":"https:\/\/www.ytn.co.kr\/_ln\/0115_202612101646342034",
-			"link":"https:\/\/n.news.naver.com\/mnews\/article\/052\/0002445015?sid=102",
-			"description":"<b>청라<\/b>국제도시 내 인천로봇랜드 조성사업은 인천시와 인천도시공사가 공동 추진하는 공영개발사업으로, 로봇산업·연구지원시설과 상업·업무·유원시설 등을 조성할 계획입니다.",
-			"pubDate":"Thu, 10 Dec 2026 16:46:00 +0900"
-		},
-		{
 			"title":"신공항 배후 705만㎡ 경제자유구역 지정 추진…대구시 용역 착수",
 			"originallink":"https:\/\/www.kbsm.net\/news\/view.php?idx=545538",
 			"link":"https:\/\/www.kbsm.net\/news\/view.php?idx=545538",
 			"description":"용역은 인천 <b>청라<\/b>국제도시 개발사업을 수행한 ㈜유신과 대구정책연구원 등이 참여한 컨소시엄이 맡는다.시는 용역 결과를 바탕으로 산업통상부와 경제자유구역 지정에 대한 사전 협의를 진행한다. 또 공항 개항 시기에... ",
+			"pubDate":"Thu, 10 Dec 2026 16:46:00 +0900"
+		},
+		{
+			"title":"[인천] 인천로봇랜드 산업용지 첫 분양...&quot;로봇기업 집적화&quot;",
+			"originallink":"https:\/\/www.ytn.co.kr\/_ln\/0115_202612101646342034",
+			"link":"https:\/\/n.news.naver.com\/mnews\/article\/052\/0002445015?sid=102",
+			"description":"<b>청라<\/b>국제도시 내 인천로봇랜드 조성사업은 인천시와 인천도시공사가 공동 추진하는 공영개발사업으로, 로봇산업·연구지원시설과 상업·업무·유원시설 등을 조성할 계획입니다.",
 			"pubDate":"Thu, 10 Dec 2026 16:46:00 +0900"
 		},
 		{
@@ -206,13 +213,6 @@
 			"link":"http:\/\/www.smedaily.co.kr\/news\/articleView.html?idxno=367366",
 			"description":"스타필드 <b>청라<\/b>(2027년 준공 목표), 화성 스타베이시티(2029년 개장 목표), 서울 청담동 아만 서울 등 대형 프로젝트를 동시에 진행하고 있다. 지난 10월에는 파라마운트 스카이댄스가 주도하는 워너브라더스 인수... ",
 			"pubDate":"Thu, 10 Dec 2026 16:36:00 +0900"
-		},
-		{
-			"title":"TK신공항 배후 705만㎡ 경제자유구역 지정 추진 본격화",
-			"originallink":"https:\/\/www.kbmaeil.com\/article\/20261210500497",
-			"link":"https:\/\/www.kbmaeil.com\/article\/20261210500497",
-			"description":"컨소시엄 대표사인 유신은 인천경제자유구역 <b>청라<\/b>국제도시 개발사업을 수행했으며 용인첨단시스템반도체 클러스터와 호남권 반도체 국가산업단지 조성 용역에도 참여한 경험을 갖고 있다. 대구시는 용역 결과를 토대로... ",
-			"pubDate":"Thu, 10 Dec 2026 16:34:00 +0900"
 		}
 	]
 }
