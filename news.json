@@ -1,9 +1,16 @@
 {
-	"lastBuildDate":"Thu, 17 Dec 2026 08:00:01 +0900",
-	"total":316927,
+	"lastBuildDate":"Thu, 17 Dec 2026 08:10:01 +0900",
+	"total":316928,
 	"start":1,
 	"display":30,
 	"items":[
+		{
+			"title":"[전국 주요 신문 톱뉴스](17일 조간)",
+			"originallink":"https:\/\/www.yna.co.kr\/view\/AKR20261217019700011?input=1195m",
+			"link":"https:\/\/n.news.naver.com\/mnews\/article\/001\/0016504032?sid=102",
+			"description":"인천일보 = <b>청라<\/b> 주민 숙원 7호선 연장, 1단계 개통 앞당긴다 ▲ 일간경기 = '동서평화물류고속도' 동서 10축 신설 ▲ 중부일보 = 이천 반도체 성장 '법'에 막혔다 ▲ 현대일보 = 인천 문학경기장 'K-컬처 복합돔' 첫 관문... ",
+			"pubDate":"Thu, 17 Dec 2026 08:00:00 +0900"
+		},
 		{
 			"title":"“7호선 <b>청라<\/b> 연장 1단계, 2028년 9월 준공”",
 			"originallink":"https:\/\/news.kbs.co.kr\/news\/pc\/view\/view.do?ncd=8741117&ref=A",
@@ -19,17 +26,17 @@
 			"pubDate":"Thu, 17 Dec 2026 06:36:00 +0900"
 		},
 		{
-			"title":"[돔구장 유치 열풍] 전국 지자체 8곳 도전장…관건은 재원 조달ㆍ운영 ...",
-			"originallink":"https:\/\/www.dnews.co.kr\/uhtml\/view.jsp?idxno=202612161021090070521",
-			"link":"https:\/\/www.dnews.co.kr\/uhtml\/view.jsp?idxno=202612161021090070521",
-			"description":"문체부, 이달 말 대ㆍ중규모 후보지 2곳 선정 <b>청라<\/b>ㆍ잠실은 민간자본 활용한 복합개발 #프로야구 삼성... 스타필드 <b>청라<\/b> 멀티스타디움(이하 <b>청라<\/b>돔)에도 관심이 쏠리고 있다. SSG의 역대 최대 규모 투자에는 <b>청라<\/b>돔... ",
-			"pubDate":"Thu, 17 Dec 2026 06:22:00 +0900"
-		},
-		{
 			"title":"[2026년을 빛낸 건축사사무소] 종합건축사사무소동일건축",
 			"originallink":"https:\/\/www.dnews.co.kr\/uhtml\/view.jsp?idxno=202612161111262160544",
 			"link":"https:\/\/www.dnews.co.kr\/uhtml\/view.jsp?idxno=202612161111262160544",
 			"description":"강남권 첫 공공재개발 디자인 수상부터 <b>청라<\/b> 수변 랜드마크 준공, 고득점 CM 용역평가까지 이끌어내며... 올해 8월 준공한 인천 <b>청라<\/b>국제도시 ‘힐링웨이’는 지하 5층~지상 10층, 연면적 2만2230㎡ 규모의 운동 및... ",
+			"pubDate":"Thu, 17 Dec 2026 06:22:00 +0900"
+		},
+		{
+			"title":"[돔구장 유치 열풍] 전국 지자체 8곳 도전장…관건은 재원 조달ㆍ운영 ...",
+			"originallink":"https:\/\/www.dnews.co.kr\/uhtml\/view.jsp?idxno=202612161021090070521",
+			"link":"https:\/\/www.dnews.co.kr\/uhtml\/view.jsp?idxno=202612161021090070521",
+			"description":"문체부, 이달 말 대ㆍ중규모 후보지 2곳 선정 <b>청라<\/b>ㆍ잠실은 민간자본 활용한 복합개발 #프로야구 삼성... 스타필드 <b>청라<\/b> 멀티스타디움(이하 <b>청라<\/b>돔)에도 관심이 쏠리고 있다. SSG의 역대 최대 규모 투자에는 <b>청라<\/b>돔... ",
 			"pubDate":"Thu, 17 Dec 2026 06:22:00 +0900"
 		},
 		{
@@ -206,13 +213,6 @@
 			"link":"https:\/\/n.news.naver.com\/mnews\/article\/666\/0000137036?sid=101",
 			"description":"7호선 <b>청라<\/b>국제도시 연장선 1단계 구간을 공사 및 시험운행 기간을 줄여 2029년 7월까지 개통한다는 목표를 내놨다. 하지만 당초 계획보다 1년8개월 늦어지는 탓에 2028년 초 스타필드·돔구장이 문을 연 뒤 <b>청라<\/b> 일대... ",
 			"pubDate":"Wed, 16 Dec 2026 18:09:00 +0900"
-		},
-		{
-			"title":"[인천시체육회장 선거]이규생 3선 성공… “체육진흥협의회 출범으로 인...",
-			"originallink":"https:\/\/www.kgnews.co.kr\/news\/article.html?no=924165",
-			"link":"https:\/\/www.kgnews.co.kr\/news\/article.html?no=924165",
-			"description":"SSG <b>청라<\/b> 시대 대비, 문학경기장 생활체육·유소년 거점 조성 추진 본격화 인천시체육회를 이끌 민선 3기... 아울러 2028년 프로야구 SSG 랜더스의 <b>청라<\/b> 돔구장 이전에 대비한 선제적 대응책도 마련한다. 기존 문학경기장을... ",
-			"pubDate":"Wed, 16 Dec 2026 18:06:00 +0900"
 		}
 	]
 }
