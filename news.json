@@ -1,9 +1,30 @@
 {
-	"lastBuildDate":"Wed, 16 Dec 2026 16:00:01 +0900",
-	"total":316866,
+	"lastBuildDate":"Wed, 16 Dec 2026 16:10:01 +0900",
+	"total":316869,
 	"start":1,
 	"display":30,
 	"items":[
+		{
+			"title":"한국지엠 '2028년 운명' 인천이 함께 대응한다…노동·시민사회 공동전...",
+			"originallink":"https:\/\/www.kgnews.co.kr\/news\/article.html?no=924076",
+			"link":"https:\/\/www.kgnews.co.kr\/news\/article.html?no=924076",
+			"description":"GM·산업은행 2018년 협약 만료 앞두고 민·관 협의체 출범…생산·고용 불확실성 대비 부평공장·<b>청라<\/b> R&amp;D... 한국지엠은 부평공장과 <b>청라<\/b> 연구개발(R&amp;D) 시설을 비롯해 지역 자동차부품 협력업체들과 연결돼 있다. 생산... ",
+			"pubDate":"Wed, 16 Dec 2026 16:06:00 +0900"
+		},
+		{
+			"title":"인천 서해구의회, 분구 이후 재정 변화에 선제 대응…“민생 안정·교통...",
+			"originallink":"https:\/\/sports.donga.com\/region\/article\/all\/20261216\/135212041\/1",
+			"link":"https:\/\/n.news.naver.com\/mnews\/article\/382\/0001310846?sid=102",
+			"description":"<b>청라<\/b>국제도시의 교통망 확충과 대규모 개발사업에 따른 주민 부담 완화 등 지역 발전 과정에서 발생하는 생활환경 문제를 해소하기 위한 정책 대안이 제시됐다. 이세리 의원은 서울도시철도 7호선 <b>청라<\/b> 연장선의 2027년... ",
+			"pubDate":"Wed, 16 Dec 2026 16:03:00 +0900"
+		},
+		{
+			"title":"인천시-노동계-시민사회, '한국지엠 미래대응 위원회' 출범",
+			"originallink":"https:\/\/news.ifm.kr\/news\/articleView.html?idxno=487481",
+			"link":"https:\/\/news.ifm.kr\/news\/articleView.html?idxno=487481",
+			"description":"부평공장과 <b>청라<\/b> R&amp;D 시설, 지역 자동차부품 협력업체 등 인천 제조업과 고용에서 핵심 비중을 차지하는 한국지엠의 향후 사업 방향 변화가 지역 산업 생태계에 미칠 파장에 선제적으로 대응하겠다는 취지다. 협의체는... ",
+			"pubDate":"Wed, 16 Dec 2026 16:02:00 +0900"
+		},
 		{
 			"title":"7호선 <b>청라<\/b>연장 개통 2029년 7월 목표… 주민 교통불편 장기화, 책임 규...",
 			"originallink":"https:\/\/www.dailyt.co.kr\/article\/view\/dlt202612160017",
@@ -26,17 +47,17 @@
 			"pubDate":"Wed, 16 Dec 2026 15:46:00 +0900"
 		},
 		{
-			"title":"서해구의회, 2027년도 예산안 의결…의정활동비 등 1억6,566만원 감액",
-			"originallink":"https:\/\/www.gukjenews.com\/news\/articleView.html?idxno=3784052",
-			"link":"https:\/\/www.gukjenews.com\/news\/articleView.html?idxno=3784052",
-			"description":"이세리 의원은 서울도시철도 7호선 <b>청라<\/b> 연장선의 2027년 적기 개통과 대장홍대선 <b>청라<\/b> 연장사업의 국가철도망 반영을 촉구하며, <b>청라<\/b>국제도시의 교통 여건 개선과 철도 개통 전 실효성 있는 대중교통 대책 마련... ",
-			"pubDate":"Wed, 16 Dec 2026 15:42:00 +0900"
-		},
-		{
 			"title":"[초점] 인천 <b>청라<\/b>7호선 조기 개통, 시장의 약속···‘실행과 책임’",
 			"originallink":"https:\/\/www.g-enews.com\/view.php?ud=2026121613545387339ae5042aca_1",
 			"link":"https:\/\/www.g-enews.com\/view.php?ud=2026121613545387339ae5042aca_1",
 			"description":"서울도시철도 7호선 <b>청라<\/b>국제도시 연장사업이 개통 지연 우려에 직면한 가운데 인천시가 조기 개통을 위한... 한편 인천시는 개통 전까지 <b>청라<\/b> 주민들의 출퇴근 불편을 덜기 위해 내년 3월부터 <b>청라<\/b>차고지∼석남역 간... ",
+			"pubDate":"Wed, 16 Dec 2026 15:42:00 +0900"
+		},
+		{
+			"title":"서해구의회, 2027년도 예산안 의결…의정활동비 등 1억6,566만원 감액",
+			"originallink":"https:\/\/www.gukjenews.com\/news\/articleView.html?idxno=3784052",
+			"link":"https:\/\/www.gukjenews.com\/news\/articleView.html?idxno=3784052",
+			"description":"이세리 의원은 서울도시철도 7호선 <b>청라<\/b> 연장선의 2027년 적기 개통과 대장홍대선 <b>청라<\/b> 연장사업의 국가철도망 반영을 촉구하며, <b>청라<\/b>국제도시의 교통 여건 개선과 철도 개통 전 실효성 있는 대중교통 대책 마련... ",
 			"pubDate":"Wed, 16 Dec 2026 15:42:00 +0900"
 		},
 		{
@@ -54,13 +75,6 @@
 			"pubDate":"Wed, 16 Dec 2026 15:34:00 +0900"
 		},
 		{
-			"title":"이용우 의원 &quot;서울 7호선 '<b>청라<\/b>국제도시 연장' 개통 지연 송구&quot;",
-			"originallink":"https:\/\/weekly.hankooki.com\/news\/articleView.html?idxno=7199164",
-			"link":"https:\/\/weekly.hankooki.com\/news\/articleView.html?idxno=7199164",
-			"description":"<b>청라<\/b>국제도시 연장사업 종합대책 발표와 관련해 &quot;당초 약속했던 2027년 개통을 기다려 오신 주민 여러분께 지역구 국회의원으로서 송구하다&quot;며 &quot;더 이상의 개통 지연은 없어야 한다&quot;고 입장을 밝혔다. 이 의원은 &quot;<b>청라<\/b>... ",
-			"pubDate":"Wed, 16 Dec 2026 15:24:00 +0900"
-		},
-		{
 			"title":"인천시, 7호선 <b>청라<\/b>연장 개통 지연 대책…내년부터 대중교통 확충",
 			"originallink":"http:\/\/www.lak.co.kr\/news\/boardview.php?id=24565",
 			"link":"http:\/\/www.lak.co.kr\/news\/boardview.php?id=24565",
@@ -68,17 +82,24 @@
 			"pubDate":"Wed, 16 Dec 2026 15:24:00 +0900"
 		},
 		{
-			"title":"[인천] 박찬대 &quot;7호선 <b>청라<\/b>연장선 1단계, 2028년 9월 준공&quot;",
-			"originallink":"https:\/\/www.ytn.co.kr\/_ln\/0115_202612161522374711",
-			"link":"https:\/\/n.news.naver.com\/mnews\/article\/052\/0002447677?sid=102",
-			"description":"인천시가 애초 예상보다 개통 시점이 2년 이상 늦어진 서울도시철도 7호선 <b>청라<\/b> 연장선의 1단계 구간... 2022년 2월 착공한 <b>청라<\/b> 연장선은 현재 7호선 인천 종점인 석남역에서 공항철도 <b>청라<\/b>국제도시역을 연결하는 10.7... ",
-			"pubDate":"Wed, 16 Dec 2026 15:22:00 +0900"
+			"title":"이용우 의원 &quot;서울 7호선 '<b>청라<\/b>국제도시 연장' 개통 지연 송구&quot;",
+			"originallink":"https:\/\/weekly.hankooki.com\/news\/articleView.html?idxno=7199164",
+			"link":"https:\/\/weekly.hankooki.com\/news\/articleView.html?idxno=7199164",
+			"description":"<b>청라<\/b>국제도시 연장사업 종합대책 발표와 관련해 &quot;당초 약속했던 2027년 개통을 기다려 오신 주민 여러분께 지역구 국회의원으로서 송구하다&quot;며 &quot;더 이상의 개통 지연은 없어야 한다&quot;고 입장을 밝혔다. 이 의원은 &quot;<b>청라<\/b>... ",
+			"pubDate":"Wed, 16 Dec 2026 15:24:00 +0900"
 		},
 		{
 			"title":"인천 서해구의회, 2027년도 본예산 1조122억6222만원 확정",
 			"originallink":"https:\/\/www.m-i.kr\/news\/articleView.html?idxno=2031880",
 			"link":"https:\/\/www.m-i.kr\/news\/articleView.html?idxno=2031880",
 			"description":"이세리 의원은 서울도시철도 7호선 <b>청라<\/b> 연장선의 2027년 적기 개통과 대장홍대선 <b>청라<\/b> 연장사업의 국가철도망 반영을 촉구했다. 철도 개통 전까지 주민들이 체감할 수 있는 대중교통 대책을 마련하고 지역 정치권과... ",
+			"pubDate":"Wed, 16 Dec 2026 15:22:00 +0900"
+		},
+		{
+			"title":"[인천] 박찬대 &quot;7호선 <b>청라<\/b>연장선 1단계, 2028년 9월 준공&quot;",
+			"originallink":"https:\/\/www.ytn.co.kr\/_ln\/0115_202612161522374711",
+			"link":"https:\/\/n.news.naver.com\/mnews\/article\/052\/0002447677?sid=102",
+			"description":"인천시가 애초 예상보다 개통 시점이 2년 이상 늦어진 서울도시철도 7호선 <b>청라<\/b> 연장선의 1단계 구간... 2022년 2월 착공한 <b>청라<\/b> 연장선은 현재 7호선 인천 종점인 석남역에서 공항철도 <b>청라<\/b>국제도시역을 연결하는 10.7... ",
 			"pubDate":"Wed, 16 Dec 2026 15:22:00 +0900"
 		},
 		{
@@ -103,17 +124,17 @@
 			"pubDate":"Wed, 16 Dec 2026 15:04:00 +0900"
 		},
 		{
-			"title":"서해소방서, 하나금융그룹 데이터센터 화재예방 현장예찰",
-			"originallink":"http:\/\/fpn119.co.kr\/260979",
-			"link":"http:\/\/fpn119.co.kr\/260979",
-			"description":"예찰에는 소방서장, 예방지도팀장, <b>청라<\/b>119안전센터장 등 소방공무원 6명과 시설 관계자 4명 등 총 10명이 참석했다. 소방서는 시설 관계자로부터 소방안전관리 현황을 청취하고 화재 발생 시 초기 대응체계와 대피 동선... ",
-			"pubDate":"Wed, 16 Dec 2026 15:02:00 +0900"
-		},
-		{
 			"title":"'물건 팔아 이자 절반도 못 갚는데' 이마트, 영구채 1조 찍어 자회사 수...",
 			"originallink":"https:\/\/www.newsquest.co.kr\/news\/articleView.html?idxno=307249",
 			"link":"https:\/\/www.newsquest.co.kr\/news\/articleView.html?idxno=307249",
 			"description":"신세계프라퍼티가 '스타베이 시티'(총사업비 약 9조4000억원), '그랜드 스타필드 광주'(1조3400억원), '스타필드 <b>청라<\/b>'(1조3000억원), '스타필드 창원'(7000억원) 등 총 12조7000억원이 넘는 초대형 개발사업을 동시에... ",
+			"pubDate":"Wed, 16 Dec 2026 15:02:00 +0900"
+		},
+		{
+			"title":"서해소방서, 하나금융그룹 데이터센터 화재예방 현장예찰",
+			"originallink":"http:\/\/fpn119.co.kr\/260979",
+			"link":"http:\/\/fpn119.co.kr\/260979",
+			"description":"예찰에는 소방서장, 예방지도팀장, <b>청라<\/b>119안전센터장 등 소방공무원 6명과 시설 관계자 4명 등 총 10명이 참석했다. 소방서는 시설 관계자로부터 소방안전관리 현황을 청취하고 화재 발생 시 초기 대응체계와 대피 동선... ",
 			"pubDate":"Wed, 16 Dec 2026 15:02:00 +0900"
 		},
 		{
@@ -192,27 +213,6 @@
 			"link":"https:\/\/www.jasm.co.kr\/news\/view\/328368\/?sc=Naver",
 			"description":"인천시가 지반 침하 등으로 당초 예상보다 개통 시점이 2년 이상 지연된 서울도시철도 7호선 <b>청라<\/b> 연장선의 1단계 구간 건설 사업을 2028년 9월까지 준공하기로 했다. <b>청라<\/b> 연장선 1단계 사업 구간은 001 정거장∼005-1... ",
 			"pubDate":"Wed, 16 Dec 2026 14:20:00 +0900"
-		},
-		{
-			"title":"GM·산은 협약 만료 앞두고 인천 지역사회 뭉쳤다",
-			"originallink":"https:\/\/www.joongdo.co.kr\/web\/view.php?key=20261216010005654",
-			"link":"https:\/\/www.joongdo.co.kr\/web\/view.php?key=20261216010005654",
-			"description":"▲부평공장·<b>청라<\/b> R&amp;D·협력업체 얽힌 인천 핵심 산업…민·관·노 연대 구축 한국지엠은 부평 생산공장과 <b>청라<\/b> 연구개발(R&amp;D) 법인, 그리고 지역 내 수많은 자동차부품 협력업체와 맞물려 인천 제조업과 일자리 생태계의... ",
-			"pubDate":"Wed, 16 Dec 2026 14:14:00 +0900"
-		},
-		{
-			"title":"인천시, 서울7호선 <b>청라<\/b>연장선 '공기 단축·차량 임차' 종합대책 발표",
-			"originallink":"https:\/\/www.joongdo.co.kr\/web\/view.php?key=20261216010005552",
-			"link":"https:\/\/www.joongdo.co.kr\/web\/view.php?key=20261216010005552",
-			"description":"당초 2027년으로 예정됐던 서울지하철 7호선 <b>청라<\/b>국제도시 연장선의 개통이 공정 차질과 차량 제작사 문제로... 인천광역시는 16일 시청 브리핑룸에서 기자회견을 열고 서울7호선 <b>청라<\/b>국제도시 연장사업의 지연 경위와... ",
-			"pubDate":"Wed, 16 Dec 2026 14:14:00 +0900"
-		},
-		{
-			"title":"크릿벤처스, AI 수학 교육 스타트업 올마이티캠퍼스에 시리즈A 투자",
-			"originallink":"https:\/\/www.hankyung.com\/article\/202612162852r",
-			"link":"https:\/\/n.news.naver.com\/mnews\/article\/015\/0005366377?sid=101",
-			"description":"현재 서울 대치동·아현동과 인천 송도·<b>청라<\/b>, 경기 배곧, 세종 등 6개 지역에서 직영 학원 9곳을 운영하고 있다. 온라인관을 포함해 관리하는 학생은 약 2000명이다. 회사는 이번 투자금을 바탕으로 AI 기술 고도화와 해외... ",
-			"pubDate":"Wed, 16 Dec 2026 14:13:00 +0900"
 		}
 	]
 }
