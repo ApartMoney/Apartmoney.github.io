@@ -1,9 +1,16 @@
 {
-	"lastBuildDate":"Wed, 23 Dec 2026 20:50:01 +0900",
-	"total":317320,
+	"lastBuildDate":"Wed, 23 Dec 2026 21:00:00 +0900",
+	"total":317321,
 	"start":1,
 	"display":30,
 	"items":[
+		{
+			"title":"하나은행, 부행장 4명 승진…포용금융·AI 전환 전담 조직 신설",
+			"originallink":"http:\/\/www.popcornnews.net\/news\/articleView.html?idxno=145361",
+			"link":"http:\/\/www.popcornnews.net\/news\/articleView.html?idxno=145361",
+			"description":"그룹의 <b>청라<\/b> 헤드쿼터 이전에 맞춰 인천지역 영업 기반도 강화한다. 기존 경인영업본부를 인천하나영업본부로 변경하고 인천과 부천지역에서 오랜 영업 경험을 쌓은 유충선 서부영업본부장을 이동 배치했다. 여성... ",
+			"pubDate":"Wed, 23 Dec 2026 20:56:00 +0900"
+		},
 		{
 			"title":"하나금융, 부회장 3총괄 체제…하나은행 부행장 4명 승진",
 			"originallink":"https:\/\/www.koreareport.co.kr\/news\/articleView.html?idxno=56360",
@@ -54,13 +61,6 @@
 			"pubDate":"Wed, 23 Dec 2026 20:29:00 +0900"
 		},
 		{
-			"title":"하나금융, '3총괄' 책임경영 체제 도입 … 은행 부행장 4명 승진",
-			"originallink":"https:\/\/biz.newdaily.co.kr\/site\/data\/html\/2026\/12\/23\/2026122350362.html",
-			"link":"https:\/\/biz.newdaily.co.kr\/site\/data\/html\/2026\/12\/23\/2026122350362.html",
-			"description":"<b>청라<\/b> 헤드쿼터 이전에 맞춰 인천지역 영업 조직도 정비했다. 기존 경인영업본부를 인천하나영업본부로 변경하고 인천·부천지역에서 오랜 영업 경험을 쌓은 유충선 서부영업본부장을 이동 배치했다. 뉴데일리 신희강",
-			"pubDate":"Wed, 23 Dec 2026 20:16:00 +0900"
-		},
-		{
 			"title":"하나금융, 내년 조직개편…미래사업·생산적금융·시너지 3총괄 체계",
 			"originallink":"https:\/\/byline.network\/?p=9004111222633298",
 			"link":"https:\/\/byline.network\/?p=9004111222633298",
@@ -68,17 +68,24 @@
 			"pubDate":"Wed, 23 Dec 2026 20:16:00 +0900"
 		},
 		{
-			"title":"‘전기료 미납’ 홈플러스 인하점 28일부터 단전… 임대매장들 폐업 위...",
-			"originallink":"https:\/\/www.kyeongin.com\/article\/1777510",
-			"link":"https:\/\/www.kyeongin.com\/article\/1777510",
-			"description":"한국전력공사는 인하점을 포함해 작전점, 구월점, 간석점, 인천<b>청라<\/b>점에 단전 예고를 했다. 한전은 공급 약관에 따라 전기요금이 2개월 미납되면 단전 예고를 한다. 3개월 이상 요금 미납 시 전기 공급을 중단한다. 아직... ",
-			"pubDate":"Wed, 23 Dec 2026 20:14:00 +0900"
+			"title":"하나금융, '3총괄' 책임경영 체제 도입 … 은행 부행장 4명 승진",
+			"originallink":"https:\/\/biz.newdaily.co.kr\/site\/data\/html\/2026\/12\/23\/2026122350362.html",
+			"link":"https:\/\/biz.newdaily.co.kr\/site\/data\/html\/2026\/12\/23\/2026122350362.html",
+			"description":"<b>청라<\/b> 헤드쿼터 이전에 맞춰 인천지역 영업 조직도 정비했다. 기존 경인영업본부를 인천하나영업본부로 변경하고 인천·부천지역에서 오랜 영업 경험을 쌓은 유충선 서부영업본부장을 이동 배치했다. 뉴데일리 신희강",
+			"pubDate":"Wed, 23 Dec 2026 20:16:00 +0900"
 		},
 		{
 			"title":"하나금융, 3총괄 체제로 사업 재편...이호성 부회장 신규 선임",
 			"originallink":"https:\/\/www.youthdaily.co.kr\/news\/article.html?no=231604",
 			"link":"https:\/\/www.youthdaily.co.kr\/news\/article.html?no=231604",
 			"description":"그룹의 <b>청라<\/b> 헤드쿼터 이전에 맞춰 기존 경인영업본부를 인천하나영업본부로 개편하고, 인천·부천 지역... 확보에도 속도를 낼 계획이다. 【 청년일보=김두환 기자 】 하나금융그룹 <b>청라<\/b> 본사 전경[사진=하나금융그룹]",
+			"pubDate":"Wed, 23 Dec 2026 20:14:00 +0900"
+		},
+		{
+			"title":"‘전기료 미납’ 홈플러스 인하점 28일부터 단전… 임대매장들 폐업 위...",
+			"originallink":"https:\/\/www.kyeongin.com\/article\/1777510",
+			"link":"https:\/\/www.kyeongin.com\/article\/1777510",
+			"description":"한국전력공사는 인하점을 포함해 작전점, 구월점, 간석점, 인천<b>청라<\/b>점에 단전 예고를 했다. 한전은 공급 약관에 따라 전기요금이 2개월 미납되면 단전 예고를 한다. 3개월 이상 요금 미납 시 전기 공급을 중단한다. 아직... ",
 			"pubDate":"Wed, 23 Dec 2026 20:14:00 +0900"
 		},
 		{
@@ -110,6 +117,13 @@
 			"pubDate":"Wed, 23 Dec 2026 20:06:00 +0900"
 		},
 		{
+			"title":"하나금융, ‘미래·생산적금융·시너지’ 3총괄 체제로 재편⋯이호성 행...",
+			"originallink":"https:\/\/www.etoday.co.kr\/news\/view\/2664813",
+			"link":"https:\/\/www.etoday.co.kr\/news\/view\/2664813",
+			"description":"그룹의 <b>청라<\/b> 헤드쿼터 이전에 맞춰 기존 경인영업본부를 인천하나영업본부로 개편하고 인천·부천 지역 영업 경험을 갖춘 유충선 서부영업본부장을 이동 배치했다. 조직개편은 포용금융과 생산적금융, AI 전환에... ",
+			"pubDate":"Wed, 23 Dec 2026 20:02:00 +0900"
+		},
+		{
 			"title":"하나금융, 3인 부회장 체제 유지…미래·생산적금융·시너지 '초점'",
 			"originallink":"https:\/\/news.einfomax.co.kr\/news\/articleView.html?idxno=4451100",
 			"link":"https:\/\/news.einfomax.co.kr\/news\/articleView.html?idxno=4451100",
@@ -122,20 +136,6 @@
 			"link":"https:\/\/n.news.naver.com\/mnews\/article\/016\/0002741121?sid=101",
 			"description":"이번 임원 인사에서 신규 위촉된 임원 15명 중 8명은 영업 현장에서 실행력을 쌓은 영업점장 출신이며, 특히, 그룹 <b>청라<\/b> 헤드쿼터 이전에 따른 인천지역 밀착을 강화하기 위해 기존 경인영업본부를 인천하나영업본부로... ",
 			"pubDate":"Wed, 23 Dec 2026 20:02:00 +0900"
-		},
-		{
-			"title":"하나금융, ‘미래·생산적금융·시너지’ 3총괄 체제로 재편⋯이호성 행...",
-			"originallink":"https:\/\/www.etoday.co.kr\/news\/view\/2664813",
-			"link":"https:\/\/www.etoday.co.kr\/news\/view\/2664813",
-			"description":"그룹의 <b>청라<\/b> 헤드쿼터 이전에 맞춰 기존 경인영업본부를 인천하나영업본부로 개편하고 인천·부천 지역 영업 경험을 갖춘 유충선 서부영업본부장을 이동 배치했다. 조직개편은 포용금융과 생산적금융, AI 전환에... ",
-			"pubDate":"Wed, 23 Dec 2026 20:02:00 +0900"
-		},
-		{
-			"title":"'한은 세종行' 변수 만난 인천본부 사옥 이전",
-			"originallink":"https:\/\/www.incheonilbo.com\/news\/articleView.html?idxno=1340097",
-			"link":"https:\/\/www.incheonilbo.com\/news\/articleView.html?idxno=1340097",
-			"description":"▶ 관련기사 : 인천일보 8월4일자 1면 &quot;낡고 무거워진 한은 인천본부…새 청사 필요&quot; 용역에서는 당초 제물포구를 비롯해 연수구 송도, 서해구 <b>청라<\/b> 등 여러 지역을 대상으로 적정 입지를 검토해 온 것으로 파악된다.... ",
-			"pubDate":"Wed, 23 Dec 2026 20:00:00 +0900"
 		},
 		{
 			"title":"하나금융, 3총괄 체제로 재편…하나은행 부행장 4명 승진·AI혁신단 신설",
@@ -152,6 +152,20 @@
 			"pubDate":"Wed, 23 Dec 2026 20:00:00 +0900"
 		},
 		{
+			"title":"'한은 세종行' 변수 만난 인천본부 사옥 이전",
+			"originallink":"https:\/\/www.incheonilbo.com\/news\/articleView.html?idxno=1340097",
+			"link":"https:\/\/www.incheonilbo.com\/news\/articleView.html?idxno=1340097",
+			"description":"▶ 관련기사 : 인천일보 8월4일자 1면 &quot;낡고 무거워진 한은 인천본부…새 청사 필요&quot; 용역에서는 당초 제물포구를 비롯해 연수구 송도, 서해구 <b>청라<\/b> 등 여러 지역을 대상으로 적정 입지를 검토해 온 것으로 파악된다.... ",
+			"pubDate":"Wed, 23 Dec 2026 20:00:00 +0900"
+		},
+		{
+			"title":"하나금융, '3총괄' 조직 체계 도입…은행 부행장 4명 승진",
+			"originallink":"https:\/\/www.ajunews.com\/view\/20261223195404850",
+			"link":"https:\/\/www.ajunews.com\/view\/20261223195404850",
+			"description":"2027년 조직개편 및 임원 인사 '미래사업·생산적금융·시너지' 재편 아주경제=이성진 기자 leesj@ajunews.com 인천광역시 서해구 <b>청라<\/b>동에 위치한 하나금융그룹 본사 전경. 2026.10.02[사진=유나현 기자 shooting@ajunews.com]... ",
+			"pubDate":"Wed, 23 Dec 2026 19:56:00 +0900"
+		},
+		{
 			"title":"[2026 금융 결산②] AI 해킹·역대 최대 과징금…금융 신뢰 시험대",
 			"originallink":"https:\/\/www.newspost.kr\/news\/articleView.html?idxno=228795",
 			"link":"https:\/\/www.newspost.kr\/news\/articleView.html?idxno=228795",
@@ -166,24 +180,17 @@
 			"pubDate":"Wed, 23 Dec 2026 19:56:00 +0900"
 		},
 		{
-			"title":"하나금융, '3총괄' 조직 체계 도입…은행 부행장 4명 승진",
-			"originallink":"https:\/\/www.ajunews.com\/view\/20261223195404850",
-			"link":"https:\/\/www.ajunews.com\/view\/20261223195404850",
-			"description":"2027년 조직개편 및 임원 인사 '미래사업·생산적금융·시너지' 재편 아주경제=이성진 기자 leesj@ajunews.com 인천광역시 서해구 <b>청라<\/b>동에 위치한 하나금융그룹 본사 전경. 2026.10.02[사진=유나현 기자 shooting@ajunews.com]... ",
-			"pubDate":"Wed, 23 Dec 2026 19:56:00 +0900"
+			"title":"하나금융, ‘3총괄 체제’로 조직 재편…이호성 지주 부회장 선임",
+			"originallink":"https:\/\/www.dt.co.kr\/article\/12102280?ref=naver",
+			"link":"https:\/\/n.news.naver.com\/mnews\/article\/029\/0003066124?sid=101",
+			"description":"<b>청라<\/b> 헤드쿼터 이전에 대비한 인사도 이뤄졌다. 기존 경인영업본부를 인천하나영업본부로 개편하고 인천·부천지역 근무 경험이 있는 유충선 서부영업본부장을 배치했다. 준법감시인에는 소비자보호와 검사 업무를... ",
+			"pubDate":"Wed, 23 Dec 2026 19:54:00 +0900"
 		},
 		{
 			"title":"하나금융, 그룹 3대 총괄 체계 도입 … 포용금융·AI 전환에 역량 집중",
 			"originallink":"http:\/\/www.worktoday.co.kr\/news\/articleView.html?idxno=94367",
 			"link":"http:\/\/www.worktoday.co.kr\/news\/articleView.html?idxno=94367",
 			"description":"특히 그룹 <b>청라<\/b> 헤드쿼터 이전에 따른 인천지역 밀착 경영을 강화하기 위해 기존 경인영업본부를 인천하나영업본부로 변경했다. 본부장에는 인천·부천지역에서 근무 경험을 쌓은 유충선 서부영업본부장을 이동... ",
-			"pubDate":"Wed, 23 Dec 2026 19:54:00 +0900"
-		},
-		{
-			"title":"하나금융, ‘3총괄 체제’로 조직 재편…이호성 지주 부회장 선임",
-			"originallink":"https:\/\/www.dt.co.kr\/article\/12102280?ref=naver",
-			"link":"https:\/\/n.news.naver.com\/mnews\/article\/029\/0003066124?sid=101",
-			"description":"<b>청라<\/b> 헤드쿼터 이전에 대비한 인사도 이뤄졌다. 기존 경인영업본부를 인천하나영업본부로 개편하고 인천·부천지역 근무 경험이 있는 유충선 서부영업본부장을 배치했다. 준법감시인에는 소비자보호와 검사 업무를... ",
 			"pubDate":"Wed, 23 Dec 2026 19:54:00 +0900"
 		},
 		{
@@ -206,13 +213,6 @@
 			"link":"https:\/\/www.joongangenews.com\/news\/articleView.html?idxno=573233",
 			"description":"그룹 <b>청라<\/b> 헤드쿼터 이전에 맞춰 경인영업본부는 인천하나영업본부로 변경하고 유충선 서부영업본부장을 본부장으로 배치했다. 준법감시인에는 정준형 검사본부장, 신탁투자상품사업단장에는 정대중 신탁... ",
 			"pubDate":"Wed, 23 Dec 2026 19:46:00 +0900"
-		},
-		{
-			"title":"하나금융, '미래·생산적금융·시너지' 3총괄 체제…포용금융·AX 조직 강...",
-			"originallink":"https:\/\/www.news1.kr\/finance\/general-finance\/6397181",
-			"link":"https:\/\/n.news.naver.com\/mnews\/article\/421\/0009362578?sid=101",
-			"description":"하나금융의 <b>청라<\/b> 헤드쿼터 이전에 맞춰 경인영업본부는 인천하나영업본부로 명칭을 변경하고 인천·부천 지역에서 근무 경험을 쌓은 유충선 서부영업본부장을 본부장으로 배치했다.",
-			"pubDate":"Wed, 23 Dec 2026 19:41:00 +0900"
 		}
 	]
 }
