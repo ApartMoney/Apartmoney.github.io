@@ -1,9 +1,23 @@
 {
-	"lastBuildDate":"Wed, 23 Dec 2026 15:40:01 +0900",
-	"total":317260,
+	"lastBuildDate":"Wed, 23 Dec 2026 15:50:01 +0900",
+	"total":317262,
 	"start":1,
 	"display":30,
 	"items":[
+		{
+			"title":"인천경제청 경관아카데미 10년… 시민 참여 확대",
+			"originallink":"https:\/\/www.newscj.com\/news\/articleView.html?idxno=3459959",
+			"link":"https:\/\/www.newscj.com\/news\/articleView.html?idxno=3459959",
+			"description":"인천경제청은 23일 홀리데이인 송도에서 송도·영종·<b>청라<\/b> 주민자치회 위원과 경관위원, 건축·도시 분야 전문가 등이 참석한 가운데 '2026 경관아카데미'를 개최했다. 이날 행사에서는 지난해 9월부터 올해 9월까지... ",
+			"pubDate":"Wed, 23 Dec 2026 15:44:00 +0900"
+		},
+		{
+			"title":"인천경제청, 우수 건축물 4곳 선정…경관아카데미 10년 조명",
+			"originallink":"http:\/\/www.newstown.co.kr\/news\/articleView.html?idxno=726578",
+			"link":"http:\/\/www.newstown.co.kr\/news\/articleView.html?idxno=726578",
+			"description":"인천경제자유구역청은 23일 홀리데이인 송도에서 송도·영종·<b>청라<\/b> 주민자치회 위원과 IFEZ 경관위원, 건축·도시 분야 전문가 등이 참석한 가운데 '2026 IFEZ 경관아카데미'를 개최했다. 이번 행사는 경관아카데미 출범... ",
+			"pubDate":"Wed, 23 Dec 2026 15:42:00 +0900"
+		},
 		{
 			"title":"환경공단·극지연구소 인천 잔류…폴리텍·항공안전기술원은 지방이전...",
 			"originallink":"https:\/\/www.siminsori.com\/news\/articleView.html?idxno=402954",
@@ -187,13 +201,6 @@
 			"pubDate":"Wed, 23 Dec 2026 11:14:00 +0900"
 		},
 		{
-			"title":"서해구 새마을회, 2026년 새마을지도자대회 개최",
-			"originallink":"https:\/\/www.gukjenews.com\/news\/articleView.html?idxno=3790745",
-			"link":"https:\/\/www.gukjenews.com\/news\/articleView.html?idxno=3790745",
-			"description":"정부포상 수상자로는 이기학 서해구새마을협의회장이 새마을표창을, 심설희 <b>청라<\/b>1동부녀회 회장이 행정안전부장관표창을 각각 받았다. 개인표창 부문 수상자는 총37명이다. 구청장과 시장, 구의장 표창 외에... ",
-			"pubDate":"Wed, 23 Dec 2026 11:08:00 +0900"
-		},
-		{
 			"title":"인천 '계양 서해그랑블 뉴어반', 교통 인프라 개선 속 공급",
 			"originallink":"https:\/\/www.ksilbo.co.kr\/news\/articleView.html?idxno=1076010",
 			"link":"https:\/\/www.ksilbo.co.kr\/news\/articleView.html?idxno=1076010",
@@ -201,18 +208,11 @@
 			"pubDate":"Wed, 23 Dec 2026 11:08:00 +0900"
 		},
 		{
-			"title":"서해구, 재개발·재건축 정비구역 지정으로 원도심 정비사업 속도",
-			"originallink":"https:\/\/www.gukjenews.com\/news\/articleView.html?idxno=3790737",
-			"link":"https:\/\/www.gukjenews.com\/news\/articleView.html?idxno=3790737",
-			"description":"<b>청라<\/b>국제도시·루원시티의 주요 개발사업은 물론 원도심에서 진행하는 재개발·재건축까지 종합 관리하며 지원한다. 지원단은 개별 사업의 현안과 진행 상황을 살피고 관련 부서의 협업을 이끈다. 복잡한 행정절차... ",
-			"pubDate":"Wed, 23 Dec 2026 11:06:00 +0900"
-		},
-		{
-			"title":"인천에 있던 항공안전기술원·한국폴리텍 지방행",
-			"originallink":"http:\/\/www.incheonin.com\/news\/articleView.html?idxno=123257",
-			"link":"http:\/\/www.incheonin.com\/news\/articleView.html?idxno=123257",
-			"description":"인천에서는 부평구 구산동에 본부를 둔 한국폴리텍이 울산으로, 서해구 <b>청라<\/b>동에 본사를 둔 항공안전기술원은 경북으로 각각 이전한다. 한국폴리텍은 사립학교법에 따른 학교법인이지만 공공기관으로 지정해... ",
-			"pubDate":"Wed, 23 Dec 2026 10:56:00 +0900"
+			"title":"서해구 새마을회, 2026년 새마을지도자대회 개최",
+			"originallink":"https:\/\/www.gukjenews.com\/news\/articleView.html?idxno=3790745",
+			"link":"https:\/\/www.gukjenews.com\/news\/articleView.html?idxno=3790745",
+			"description":"정부포상 수상자로는 이기학 서해구새마을협의회장이 새마을표창을, 심설희 <b>청라<\/b>1동부녀회 회장이 행정안전부장관표창을 각각 받았다. 개인표창 부문 수상자는 총37명이다. 구청장과 시장, 구의장 표창 외에... ",
+			"pubDate":"Wed, 23 Dec 2026 11:08:00 +0900"
 		}
 	]
 }
